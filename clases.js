@@ -16,7 +16,7 @@ export class Sumas{
 }
 
 
-export class Restas{
+class Restas{
     restaDousNumeros(a,b){
         return a-b;
     }
