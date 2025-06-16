@@ -1,8 +1,15 @@
-import {Sumas} from './clases.js';
-//####### INSTANCIAS DAS CLASSES #######
-let instanciaSumas = new Sumas(3, 5); //instancia a classe Sumas, mediante a palabra chave 'new'
-//let instanciaRestas = new Restas(); //instancia a clase Restas, mediante a palabra chave 'new'
+import { Calculadora } from './Calculadora.js';
+// ## Instancia da classe Calculadora
+let calculadora = new Calculadora();//iniciando a instancia da classe Calculadora
 
-let resultadoSumaDousNumeros = instanciaSumas.sumaDousNumeros(); //chama o método sumaDousNumeros da instancia instanciaSumas
-//####### MÉTODOS DAS CLASSES #######
-console.log(resultadoSumaDousNumeros); //chama o método sumaDousNumeros da instancia instanciaSumas
+// ## Métodos da classe Calculadora
+let sumaValores = calculadora.suma(10, 20);
+let restaValores = calculadora.resta(10, 20);
+let multiplicacionValores = calculadora.multiplicacion(10, 20);
+let divisionValores = calculadora.division(10, 20);
+
+// ## Imprimindo os valores
+console.log(sumaValores);
+console.log(restaValores);
+console.log(multiplicacionValores);
+console.log(divisionValores);
